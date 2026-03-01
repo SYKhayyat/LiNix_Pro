@@ -1,0 +1,15 @@
+# Development tools
+[apt]
+build-essential
+python3
+nodejs
+npm
+
+[pacman]
+base-devel
+python
+nodejs
+
+[npm]
+typescript
+neovim

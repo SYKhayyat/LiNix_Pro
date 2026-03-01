@@ -1,0 +1,4 @@
+# Flatpak applications
+[flatpak]
+org.vim.MouseTerm
+org.weblaudiod.WebAudioExtension

@@ -1,0 +1,15 @@
+# LiNix Configuration File
+# Place this in config.toml next to declareApps.py
+
+# Package managers to enable
+enabled_backends = ["apt", "pacman", "zypper", "dnf", "apk", "flatpak", "npm", "yarn", "bun", "pip", "pipx", "poetry", "cargo", "gem", "composer", "go", "brew", "snap", "github"]
+
+# Hostname-specific groups (packages only on specific machines)
+[hostname_groups]
+workstation = ["vim", "git", "tmux"]
+laptop = ["bluetooth", "NetworkManager"]
+
+# Group-level hooks (requires groups/ directory)
+[groups.base]
+before_install = { "vim" = "echo 'Installing vim...'" }
+after_install = { "vim" = "systemctl enable vim" }

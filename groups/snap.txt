@@ -1,0 +1,7 @@
+# Snap packages
+# Install via system snapd
+
+[snap]
+# firefox
+# vlc
+# chromium

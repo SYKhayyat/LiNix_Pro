@@ -1,0 +1,14 @@
+# GitHub Releases
+# Install packages directly from GitHub release URLs
+
+[github]
+# Auto-latest format - specify repo and type, it fetches the latest release
+# It will update to the newest version on every sync
+starship = "https://github.com/starship/starship" {"type": "tarball"}
+
+# Exact URL format - specific version (doesn't change)
+# starship = "https://github.com/starship/starship/releases/download/v1.16.0/starship-x86_64-unknown-linux-musl.tar.gz"
+
+# Full config format - specify type and path
+# vlc = "https://get.videolan.org/vlc/3.0.18/linux/VLC-3.0.18.x86_64.AppImage" {"type": "appimage", "path": "/usr/local/bin"}
+# vscode = "https://packages.microsoft.com/repos/code/rpm/code-1.85.0-1705414603.el8.x86_64.rpm" {"type": "rpm"}

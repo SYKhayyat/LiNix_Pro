@@ -1,0 +1,32 @@
+# Bloatware to Remove
+# Packages listed here will be uninstalled when running sync with --remove-bloatware
+#
+# Format:
+# - Use [backend] header to specify which package manager to use
+# - Or list packages without header for auto-detection
+#
+# Examples:
+# [apt]
+# snapd
+# libreoffice
+#
+# [snap]
+# firefox
+# vlc
+#
+# [github]
+# some-app
+#
+# firefox
+# thunderbird
+
+[apt]
+# snapd
+# libreoffice
+
+[snap]
+# firefox
+# vlc
+
+[github]
+# some-app

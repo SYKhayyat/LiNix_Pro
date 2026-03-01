@@ -1,0 +1,8 @@
+# Base packages - installed on all machines
+[apt]
+vim
+git
+curl
+wget
+tmux
+zsh
